@@ -1,0 +1,43 @@
+﻿@inject NavigationManager _navManager;
+@inject IproductServices prdservice;
+
+<div class="input-group">
+    <input @bind-value="searchText" @bind-value:event="oninput" type="search" list="products"@onkeyup="HandlSearch" class="form-control" 
+    placeholder="search..." @ref="searchInput"/>
+    <datalist id="products">
+        @foreach (var sugg in suggestion)
+        {
+            <option>@sugg</option>
+        }
+    </datalist>
+    <div class="input-group-append">
+        <button class="btn btn-primary" @onclick="searchProducts" ><span class="oi oi-magnifying-glass"></span></button>
+    </div>
+</div>
+@code {
+    private string searchText{ get; set; }
+    private List<string> suggestion = new List<string>();
+    protected ElementReference searchInput;
+    protected override async Task OnAfterRenderAsync(bool firstRender)
+    {
+        if (firstRender)
+        {
+            await searchInput.FocusAsync();
+        }
+    }
+    public void searchProducts()
+    {
+        _navManager.NavigateTo($"search/{searchText}");
+    }
+    public async Task HandlSearch(KeyboardEventArgs args)
+    {
+        if(args.Key==null || args.Key.Equals("Enter"))
+        {
+            searchProducts();
+        }
+        else if (searchText.Length > 1)
+        {
+            suggestion = await prdservice.GetProductsSearchSuggestion(searchText);
+        }
+    }
+}

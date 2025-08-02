@@ -1,0 +1,231 @@
+{
+  "error": null,
+  "results": [
+    {
+      "UserId": 166,
+      "FirstName": null,
+      "LastName": null,
+      "UserName": "Sameer Khaire ",
+      "Email": "sameer.khaire@i3verticals.com",
+      "IsActive": true,
+      "IsFirstTime": false,
+      "UserContactId": 166,
+      "AddressLine1": "",
+      "AddressLine2": "",
+      "City": "",
+      "State": "",
+      "Country": "",
+      "ZipCode": "",
+      "PhoneNumber": "",
+      "ProfileImageURL": "https://d3qfr06490ne3j.cloudfront.net/photos/sample.jpg",
+      "RoleId": 47,
+      "RoleName": "Admin_New",
+      "ApplicationsName": [
+        "SchoolPay"
+      ],
+      "Applications": [
+        {
+          "UserApplicationId": 0,
+          "ProductId": 4,
+          "ProductName": "SchoolPay",
+          "ProductLogo": "https://d3qfr06490ne3j.cloudfront.net/content/schoolpay-teal.png",
+          "ProductAPIURL": "https://i3marketplacedev.b2clogin.com/i3marketplacedev.onmicrosoft.com/oauth2/v2.0/authorize?p=B2C_1A_HRD&client_id=9814b56f-e5f5-44e2-b2e2-b8d6d51bb65a&scope=openid%20profile%20https%3A%2F%2Fi3marketplacedev.onmicrosoft.com%2F4568fafb-b163-4bef-ba1b-ea8c929f8f1e%2FAPI.Reader&redirect_uri=https%3A%2F%2Fdev.schoolpayqa.com%2Flogin%2Fauthorize&response_mode=query&response_type=code",
+          "ApplicationEmailId": "sameer.khaire@i3verticals.com",
+          "IsAuthentication": true,
+          "Roles": [],
+          "RoleIds": []
+        },
+        {
+          "UserApplicationId": 0,
+          "ProductId": 1,
+          "ProductName": "PSA(apha4a)",
+          "ProductLogo": "https://d3qfr06490ne3j.cloudfront.net/content/admin-teal.png",
+          "ProductAPIURL": "https://i3marketplacedev.b2clogin.com/i3marketplacedev.onmicrosoft.com/oauth2/v2.0/authorize?p=B2C_1_SignIn&client_id=9814b56f-e5f5-44e2-b2e2-b8d6d51bb65a&scope=openid%20profile%20https%3A%2F%2Fi3marketplacedev.onmicrosoft.com%2F4568fafb-b163-4bef-ba1b-ea8c929f8f1e%2FAPI.Reader&redirect_uri=https%3A%2F%2Falpha4a.payschools.com%2FModule%2FSDMS%2FAzureB2C.aspx&response_mode=query&response_type=code&state=https%3A%2F%2Fdev.payschoolscentral.com%2F",
+          "ApplicationEmailId": "",
+          "IsAuthentication": false,
+          "Roles": [],
+          "RoleIds": []
+        },
+        {
+          "UserApplicationId": 0,
+          "ProductId": 2,
+          "ProductName": "PSA(apha4e)",
+          "ProductLogo": "https://d3qfr06490ne3j.cloudfront.net/content/admin-teal.png",
+          "ProductAPIURL": "https://i3marketplacedev.b2clogin.com/i3marketplacedev.onmicrosoft.com/oauth2/v2.0/authorize?p=B2C_1_SignIn&client_id=9814b56f-e5f5-44e2-b2e2-b8d6d51bb65a&scope=openid%20profile%20https%3A%2F%2Fi3marketplacedev.onmicrosoft.com%2F4568fafb-b163-4bef-ba1b-ea8c929f8f1e%2FAPI.Reader&redirect_uri=https%3A%2F%2Falpha4e.payschools.com%2FModule%2FSDMS%2FAzureB2C.aspx&response_mode=query&response_type=code&state=https%3A%2F%2Fdev.payschoolscentral.com%2F",
+          "ApplicationEmailId": "",
+          "IsAuthentication": false,
+          "Roles": [],
+          "RoleIds": []
+        },
+        {
+          "UserApplicationId": 0,
+          "ProductId": 5,
+          "ProductName": "PSC",
+          "ProductLogo": "https://d3qfr06490ne3j.cloudfront.net/content/central-teal.png",
+          "ProductAPIURL": "https://i3marketplacedev.b2clogin.com/i3marketplacedev.onmicrosoft.com/oauth2/v2.0/authorize?p=B2C_1_SignIn&client_id=9814b56f-e5f5-44e2-b2e2-b8d6d51bb65a&scope=openid%20profile%20https%3A%2F%2Fi3marketplacedev.onmicrosoft.com%2F4568fafb-b163-4bef-ba1b-ea8c929f8f1e%2FAPI.Reader&redirect_uri=https%3A%2F%2Falpha4-api.payschools.com%2FCentral%2FAuthentication%2FAzureB2CLogin&response_mode=query&response_type=code&state=https%3A%2F%2Fdev.payschoolscentral.com%2F",
+          "ApplicationEmailId": "",
+          "IsAuthentication": false,
+          "Roles": [],
+          "RoleIds": []
+        },
+        {
+          "UserApplicationId": 0,
+          "ProductId": 7,
+          "ProductName": "SamplesAF_GHH",
+          "ProductLogo": "https://d3qfr06490ne3j.cloudfront.net/content/AFlogoNew.png",
+          "ProductAPIURL": "https://i3marketplacedev.b2clogin.com/i3marketplacedev.onmicrosoft.com/oauth2/v2.0/authorize?p=B2C_1_SignIn&client_id=9814b56f-e5f5-44e2-b2e2-b8d6d51bb65a&scope=openid%20profile%20https%3A%2F%2Fi3marketplacedev.onmicrosoft.com%2F4568fafb-b163-4bef-ba1b-ea8c929f8f1e%2FAPI.Reader&redirect_uri=https%3A%2F%2Fnightly.accunfp.com&response_mode=query&response_type=code",
+          "ApplicationEmailId": "",
+          "IsAuthentication": false,
+          "Roles": [],
+          "RoleIds": []
+        },
+        {
+          "UserApplicationId": 0,
+          "ProductId": 8,
+          "ProductName": "SamplesDB_Nit_MS",
+          "ProductLogo": "https://d3qfr06490ne3j.cloudfront.net/content/AFlogoNew.png",
+          "ProductAPIURL": "https://i3marketplacedev.b2clogin.com/i3marketplacedev.onmicrosoft.com/oauth2/v2.0/authorize?p=B2C_1_SignIn&client_id=9814b56f-e5f5-44e2-b2e2-b8d6d51bb65a&scope=openid%20profile%20https%3A%2F%2Fi3marketplacedev.onmicrosoft.com%2F4568fafb-b163-4bef-ba1b-ea8c929f8f1e%2FAPI.Reader&redirect_uri=https%3A%2F%2Fnightly.accunfp.com&response_mode=query&response_type=code",
+          "ApplicationEmailId": "",
+          "IsAuthentication": false,
+          "Roles": [],
+          "RoleIds": []
+        },
+        {
+          "UserApplicationId": 0,
+          "ProductId": 9,
+          "ProductName": "SamplesNPO_Nit_MS",
+          "ProductLogo": "https://d3qfr06490ne3j.cloudfront.net/content/AFlogoNew.png",
+          "ProductAPIURL": "https://i3marketplacedev.b2clogin.com/i3marketplacedev.onmicrosoft.com/oauth2/v2.0/authorize?p=B2C_1_SignIn&client_id=9814b56f-e5f5-44e2-b2e2-b8d6d51bb65a&scope=openid%20profile%20https%3A%2F%2Fi3marketplacedev.onmicrosoft.com%2F4568fafb-b163-4bef-ba1b-ea8c929f8f1e%2FAPI.Reader&redirect_uri=https%3A%2F%2Fnightly.accunfp.com&response_mode=query&response_type=code",
+          "ApplicationEmailId": "",
+          "IsAuthentication": false,
+          "Roles": [],
+          "RoleIds": []
+        },
+        {
+          "UserApplicationId": 0,
+          "ProductId": 6,
+          "ProductName": "Inventory",
+          "ProductLogo": "https://d3qfr06490ne3j.cloudfront.net/content/inventory-teal.png",
+          "ProductAPIURL": "https://i3marketplacedev.b2clogin.com/i3marketplacedev.onmicrosoft.com/oauth2/v2.0/authorize?p=B2C_1_SignIn&client_id=9814b56f-e5f5-44e2-b2e2-b8d6d51bb65a&scope=openid%20profile%20https%3A%2F%2Fi3marketplacedev.onmicrosoft.com%2F4568fafb-b163-4bef-ba1b-ea8c929f8f1e%2FAPI.Reader&redirect_uri=https%3A%2F%2Fbackoffice.payschools.com%2Flogin.aspx&response_mode=query&response_type=code",
+          "ApplicationEmailId": "",
+          "IsAuthentication": false,
+          "Roles": [],
+          "RoleIds": []
+        }
+      ]
+    },
+    {
+      "UserId": 167,
+      "FirstName": null,
+      "LastName": null,
+      "UserName": "Misha Savliya ",
+      "Email": "Misha.Savliya@i3verticals.com",
+      "IsActive": true,
+      "IsFirstTime": false,
+      "UserContactId": 167,
+      "AddressLine1": "",
+      "AddressLine2": "",
+      "City": "",
+      "State": "",
+      "Country": "",
+      "ZipCode": "",
+      "PhoneNumber": "",
+      "ProfileImageURL": "https://d3qfr06490ne3j.cloudfront.net/photos/sample.jpg",
+      "RoleId": 47,
+      "RoleName": "Admin_New",
+      "ApplicationsName": [
+        "SchoolPay"
+      ],
+      "Applications": [
+        {
+          "UserApplicationId": 0,
+          "ProductId": 4,
+          "ProductName": "SchoolPay",
+          "ProductLogo": "https://d3qfr06490ne3j.cloudfront.net/content/schoolpay-teal.png",
+          "ProductAPIURL": "https://i3marketplacedev.b2clogin.com/i3marketplacedev.onmicrosoft.com/oauth2/v2.0/authorize?p=B2C_1A_HRD&client_id=9814b56f-e5f5-44e2-b2e2-b8d6d51bb65a&scope=openid%20profile%20https%3A%2F%2Fi3marketplacedev.onmicrosoft.com%2F4568fafb-b163-4bef-ba1b-ea8c929f8f1e%2FAPI.Reader&redirect_uri=https%3A%2F%2Fdev.schoolpayqa.com%2Flogin%2Fauthorize&response_mode=query&response_type=code",
+          "ApplicationEmailId": "sameer.khaire@i3verticals.com",
+          "IsAuthentication": true,
+          "Roles": [],
+          "RoleIds": []
+        },
+        {
+          "UserApplicationId": 0,
+          "ProductId": 1,
+          "ProductName": "PSA(apha4a)",
+          "ProductLogo": "https://d3qfr06490ne3j.cloudfront.net/content/admin-teal.png",
+          "ProductAPIURL": "https://i3marketplacedev.b2clogin.com/i3marketplacedev.onmicrosoft.com/oauth2/v2.0/authorize?p=B2C_1_SignIn&client_id=9814b56f-e5f5-44e2-b2e2-b8d6d51bb65a&scope=openid%20profile%20https%3A%2F%2Fi3marketplacedev.onmicrosoft.com%2F4568fafb-b163-4bef-ba1b-ea8c929f8f1e%2FAPI.Reader&redirect_uri=https%3A%2F%2Falpha4a.payschools.com%2FModule%2FSDMS%2FAzureB2C.aspx&response_mode=query&response_type=code&state=https%3A%2F%2Fdev.payschoolscentral.com%2F",
+          "ApplicationEmailId": "",
+          "IsAuthentication": false,
+          "Roles": [],
+          "RoleIds": []
+        },
+        {
+          "UserApplicationId": 0,
+          "ProductId": 2,
+          "ProductName": "PSA(apha4e)",
+          "ProductLogo": "https://d3qfr06490ne3j.cloudfront.net/content/admin-teal.png",
+          "ProductAPIURL": "https://i3marketplacedev.b2clogin.com/i3marketplacedev.onmicrosoft.com/oauth2/v2.0/authorize?p=B2C_1_SignIn&client_id=9814b56f-e5f5-44e2-b2e2-b8d6d51bb65a&scope=openid%20profile%20https%3A%2F%2Fi3marketplacedev.onmicrosoft.com%2F4568fafb-b163-4bef-ba1b-ea8c929f8f1e%2FAPI.Reader&redirect_uri=https%3A%2F%2Falpha4e.payschools.com%2FModule%2FSDMS%2FAzureB2C.aspx&response_mode=query&response_type=code&state=https%3A%2F%2Fdev.payschoolscentral.com%2F",
+          "ApplicationEmailId": "",
+          "IsAuthentication": false,
+          "Roles": [],
+          "RoleIds": []
+        },
+        {
+          "UserApplicationId": 0,
+          "ProductId": 5,
+          "ProductName": "PSC",
+          "ProductLogo": "https://d3qfr06490ne3j.cloudfront.net/content/central-teal.png",
+          "ProductAPIURL": "https://i3marketplacedev.b2clogin.com/i3marketplacedev.onmicrosoft.com/oauth2/v2.0/authorize?p=B2C_1_SignIn&client_id=9814b56f-e5f5-44e2-b2e2-b8d6d51bb65a&scope=openid%20profile%20https%3A%2F%2Fi3marketplacedev.onmicrosoft.com%2F4568fafb-b163-4bef-ba1b-ea8c929f8f1e%2FAPI.Reader&redirect_uri=https%3A%2F%2Falpha4-api.payschools.com%2FCentral%2FAuthentication%2FAzureB2CLogin&response_mode=query&response_type=code&state=https%3A%2F%2Fdev.payschoolscentral.com%2F",
+          "ApplicationEmailId": "",
+          "IsAuthentication": false,
+          "Roles": [],
+          "RoleIds": []
+        },
+        {
+          "UserApplicationId": 0,
+          "ProductId": 7,
+          "ProductName": "SamplesAF_GHH",
+          "ProductLogo": "https://d3qfr06490ne3j.cloudfront.net/content/AFlogoNew.png",
+          "ProductAPIURL": "https://i3marketplacedev.b2clogin.com/i3marketplacedev.onmicrosoft.com/oauth2/v2.0/authorize?p=B2C_1_SignIn&client_id=9814b56f-e5f5-44e2-b2e2-b8d6d51bb65a&scope=openid%20profile%20https%3A%2F%2Fi3marketplacedev.onmicrosoft.com%2F4568fafb-b163-4bef-ba1b-ea8c929f8f1e%2FAPI.Reader&redirect_uri=https%3A%2F%2Fnightly.accunfp.com&response_mode=query&response_type=code",
+          "ApplicationEmailId": "",
+          "IsAuthentication": false,
+          "Roles": [],
+          "RoleIds": []
+        },
+        {
+          "UserApplicationId": 0,
+          "ProductId": 8,
+          "ProductName": "SamplesDB_Nit_MS",
+          "ProductLogo": "https://d3qfr06490ne3j.cloudfront.net/content/AFlogoNew.png",
+          "ProductAPIURL": "https://i3marketplacedev.b2clogin.com/i3marketplacedev.onmicrosoft.com/oauth2/v2.0/authorize?p=B2C_1_SignIn&client_id=9814b56f-e5f5-44e2-b2e2-b8d6d51bb65a&scope=openid%20profile%20https%3A%2F%2Fi3marketplacedev.onmicrosoft.com%2F4568fafb-b163-4bef-ba1b-ea8c929f8f1e%2FAPI.Reader&redirect_uri=https%3A%2F%2Fnightly.accunfp.com&response_mode=query&response_type=code",
+          "ApplicationEmailId": "",
+          "IsAuthentication": false,
+          "Roles": [],
+          "RoleIds": []
+        },
+        {
+          "UserApplicationId": 0,
+          "ProductId": 9,
+          "ProductName": "SamplesNPO_Nit_MS",
+          "ProductLogo": "https://d3qfr06490ne3j.cloudfront.net/content/AFlogoNew.png",
+          "ProductAPIURL": "https://i3marketplacedev.b2clogin.com/i3marketplacedev.onmicrosoft.com/oauth2/v2.0/authorize?p=B2C_1_SignIn&client_id=9814b56f-e5f5-44e2-b2e2-b8d6d51bb65a&scope=openid%20profile%20https%3A%2F%2Fi3marketplacedev.onmicrosoft.com%2F4568fafb-b163-4bef-ba1b-ea8c929f8f1e%2FAPI.Reader&redirect_uri=https%3A%2F%2Fnightly.accunfp.com&response_mode=query&response_type=code",
+          "ApplicationEmailId": "",
+          "IsAuthentication": false,
+          "Roles": [],
+          "RoleIds": []
+        },
+        {
+          "UserApplicationId": 0,
+          "ProductId": 6,
+          "ProductName": "Inventory",
+          "ProductLogo": "https://d3qfr06490ne3j.cloudfront.net/content/inventory-teal.png",
+          "ProductAPIURL": "https://i3marketplacedev.b2clogin.com/i3marketplacedev.onmicrosoft.com/oauth2/v2.0/authorize?p=B2C_1_SignIn&client_id=9814b56f-e5f5-44e2-b2e2-b8d6d51bb65a&scope=openid%20profile%20https%3A%2F%2Fi3marketplacedev.onmicrosoft.com%2F4568fafb-b163-4bef-ba1b-ea8c929f8f1e%2FAPI.Reader&redirect_uri=https%3A%2F%2Fbackoffice.payschools.com%2Flogin.aspx&response_mode=query&response_type=code",
+          "ApplicationEmailId": "",
+          "IsAuthentication": false,
+          "Roles": [],
+          "RoleIds": []
+        }
+      ]
+    }
+  ]
+}

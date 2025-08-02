@@ -1,0 +1,71 @@
+﻿@page "/cart"
+@inject IcartService cartserv;
+<PageTitle>Shopping Carts</PageTitle>
+
+@if(cartprds==null || cartprds.Count() == 0)
+{
+    <p>@message</p>
+}
+else
+{
+    <div>
+        @foreach(var data in cartprds)
+        {
+            <div class="container">
+                <div class="image-wrapper">
+                    <img src=@data.ImageUrl class="oi-image"/>
+                </div>
+                <div class="name">
+                    <h5><a href="products/@data.ProductId">@data.Title</a></h5>
+                    <span>@data.ProductType</span><br/>
+                    <input type="number" value="@data.Quantity" @onchange="@((ChangeEventArgs e)=>UpdateQuantity(e,data))" class="form-control input-quantity" />
+                </div>
+                <div class="cart-product-price"> 
+                 
+                      $@(data.Price* data.Quantity)
+                 </div>
+                 
+            </div>
+            <button Class="btn btn-primary" @onclick="@(async () => await RemoveProductsFromCart(data.ProductId,data.ProductTypeId))">Delete</button>
+            <div class="py-2"></div>
+        }
+        <div class="cart-product-price">
+            Total (@cartprds.Count): $@cartprds.Sum(product => @product.Price * product.Quantity)
+        </div>
+    </div>
+}
+
+@code {
+    List<CartProductResponse> cartprds = null;
+    string message = "Loading carts...";
+    protected override async Task OnInitializedAsync()
+    {
+        await LoadCart();
+    }
+    public async Task RemoveProductsFromCart(int ProductId,int ProductTypeId)
+    {
+        await cartserv.RemoveProductFromCart(ProductId, ProductTypeId);
+        await LoadCart();
+    }
+    public async Task LoadCart()
+    {
+        if ((await cartserv.GetAllCartItem()).Count() == 0)
+        {
+            message = "Your Cart is Empty....";
+            cartprds = new List<CartProductResponse>();
+        }
+        else
+        {
+            cartprds = await cartserv.GetCartProducts();
+        }
+    }
+    private async Task UpdateQuantity(ChangeEventArgs e,CartProductResponse cartProductResponse)
+    {
+        cartProductResponse.Quantity = int.Parse(e.Value.ToString());
+        if (cartProductResponse.Quantity < 1)
+            cartProductResponse.Quantity = 1;
+        await cartserv.UpdateCartProductResponse(cartProductResponse);
+
+
+    }
+}

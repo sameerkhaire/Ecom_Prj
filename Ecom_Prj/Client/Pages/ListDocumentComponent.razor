@@ -1,0 +1,99 @@
+﻿@page "/Listdocs"
+<div class="py-2 ma-1">
+    <div class="d-flex align-left justify-left mud-width-full">
+
+        <MudIcon Icon="@Icons.Custom.FileFormats.FilePdf" Color="Color.Error" Size="Size.Large" Style="width:80px;height:60px" />
+        <div class="ma-2 ml-2">
+            <MudText Class="ml-2" Typo="Typo.subtitle1">QuickLunch Dynamic Meal Pricing.</MudText>
+            <div class="py-1"></div>
+            <MudText Class="ml-2" Typo="Typo.subtitle2">User Guide</MudText>
+
+        </div>
+
+    </div>
+
+</div>
+
+<MudDivider DividerType="DividerType.Inset" />
+
+<div class="py-2 ma-1">
+    <div class="d-flex align-left justify-left mud-width-full">
+
+        <MudIcon Icon="@Icons.Custom.FileFormats.FilePdf" Color="Color.Error" Size="Size.Large" Style="width:80px;height:60px" />
+        <div class="ma-2 ml-2">
+            <MudText Class="ml-2" Typo="Typo.subtitle1">QuickLunch Dynamic Meal Pricing.</MudText>
+            <div class="py-1"></div>
+            <MudText Class="ml-2" Typo="Typo.subtitle2">User Guide</MudText>
+
+        </div>
+
+    </div>
+
+</div>
+<div class="py-2 ma-2">
+    <div class="d-flex align-left justify-left mud-width-full">
+        <video id="myVideo" controls style="max-width: 100%; width: 140px; height: 110px;" class="rounded-lg">
+            <source src="https://d3qfr06490ne3j.cloudfront.net/unprocessed-videos/bird_small_animal_feathers_river_679.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+        </video>
+
+        <div class="ma-2 ml-2">
+            <MudText Typo="Typo.h6">Play School Admin- Walkthrough(Part-1)</MudText>
+            <div class="py-1"></div>
+            <MudButton Variant="Variant.Filled" Size="Size.Small" Color="Color.Tertiary">10 Mins</MudButton>
+
+
+        </div>
+
+    </div>
+
+</div>
+<MudGrid>
+                <MudItem xs=12 sm=6>
+        <MudPaper Class="document-list">
+            <MudList Dense="true">
+                @foreach (var document in Documents)
+                {
+                    <MudListItem Link="true" OnClick="@(() => LoadDocument(document.Url))">
+                        <MudIcon Icon="@Icons.Custom.FileFormats.FilePdf" Class="mr-2" />
+                        <MudText>@document.Name</MudText>
+                    </MudListItem>
+                }
+            </MudList>
+        </MudPaper>
+    </MudItem>
+        <MudItem xs=12 sm=6>
+        <MudPaper Class="document-viewer">
+            <iframe src="@currentDocumentUrl" Height="1500px" width="800px" />
+        </MudPaper>
+    </MudItem>
+</MudGrid>
+<MudGrid>
+    <MudItem xs=12 sm=6>
+        <MudPaper Class="document-list">
+            <MudList Dense="true">
+                @foreach (var video in videos)
+                {
+                    <MudListItem Link="true" OnClick="@(() => LoadVideos(video.VideoUrl))">
+                        <video id="myVideo" controls style="max-width: 100%; width: 140px; height: 110px;" class="rounded-lg">
+                            <source src=@video.VideoUrl type="video/mp4" />
+                            Your browser does not support the video tag.
+                        </video>
+                        <div class="ma-2 ml-2">
+                            <MudText Typo="Typo.h6">Play School Admin- Walkthrough(Part-1)</MudText>
+                            <div class="py-1"></div>
+                            <MudButton Variant="Variant.Filled" Size="Size.Small" Color="Color.Tertiary">10 Mins</MudButton>
+
+
+                        </div>
+                    </MudListItem>
+                }
+            </MudList>
+        </MudPaper>
+    </MudItem>
+    <MudItem xs=12 sm=6>
+        <MudPaper Class="document-viewer">
+            <iframe src="@currentVideoUrl" Height="1500px" width="800px" />
+        </MudPaper>
+    </MudItem>
+</MudGrid>

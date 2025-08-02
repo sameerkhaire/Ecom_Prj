@@ -1,0 +1,65 @@
+﻿@page "/counter"
+@using System.Net.Mail;
+
+<PageTitle>Counter</PageTitle>
+
+<h1>Counter</h1>
+
+<p role="status">Current count: @currentCount</p>
+
+<button class="btn btn-primary" @onclick="IncrementCount">Click me</button>
+
+<h1>@Messages</h1>
+<MudButton Color="Color.Primary" @onclick="SentMail">Sent Mail</MudButton>
+@code {
+    private int currentCount = 0;
+    private string Messages{ get; set; }
+    private void IncrementCount()
+    {
+        currentCount++;
+    }
+    private void SentMail()
+    {
+        Messages=SendMail();
+    }
+    public static string SendMail()
+    {   
+        try
+        {
+            SmtpClient smtp = new SmtpClient("smtp-mail.outlook.com");
+            smtp.Port = 587;
+            smtp.DeliveryMethod = SmtpDeliveryMethod.Network;
+            smtp.UseDefaultCredentials = false;
+            System.Net.NetworkCredential credential = new System.Net.NetworkCredential("sameer.khaire@i3verticals.com", "Sam7038@");
+            smtp.EnableSsl = true;
+            smtp.Credentials = credential;
+            MailMessage mail = new MailMessage("sameer.khaire@i3verticals.com", "sameerkhaire7038@gmail.com");
+            mail.Subject = "Mail with Multiple Attachment File";
+            mail.Body = "<h1> This is  mail body</h1>";
+            mail.IsBodyHtml = true;
+            smtp.Send(mail);
+            return "Mailsent";
+            // using(MailMessage mail=new MailMessage())
+            // {
+            //     mail.From = new MailAddress("");
+            //     mail.To.Add("");
+            //     mail.Subject = "Mail with Multiple Attachment File";
+            //     mail.Body = "<h1> This is  mail body</h1>";
+            //     mail.IsBodyHtml = true;
+            //    // string Attachment = $"{Directory.GetCurrentDirectory()}{@"\wwwroot\icon-192.png"}";
+            //    // mail.Attachments.Add(new Attachment(Attachment));
+            //     using(SmtpClient smtp=new SmtpClient("smtp.gmail.com", 587))
+            //     {
+            //         smtp.Credentials = new System.Net.NetworkCredential("sameer.khaire@i3verticals.com", "Sam7038@");
+            //         smtp.EnableSsl = true;
+            //         smtp.Send(mail);
+            //         return "mail sent...";
+            //     }
+            // }
+        }
+        catch (Exception ex)
+        {
+            return ex.Message;
+        }
+    }
+}

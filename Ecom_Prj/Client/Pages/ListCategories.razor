@@ -1,0 +1,24 @@
+﻿@page "/category"
+@inject ICategoryServices _CategoryServices;
+<h3>ListCategories</h3>
+
+@if (_categories == null)
+{
+    <p><em>Loading...</em></p>
+}
+else
+{
+    <ul class="list-unstyled">
+        @foreach (var cat in _categories)
+        {
+            <li class="media my-3">
+                <div class="media-img-wrapper mr-2">
+                    <a href="#">
+                        <img class="media-img" src="@cat.Url" alt="@cat.Name" />
+                    </a>
+                </div>
+             
+            </li>
+        }
+    </ul>
+}

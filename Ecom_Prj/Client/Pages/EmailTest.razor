@@ -1,0 +1,69 @@
+﻿@page "/emailtest"
+@inject IEmailInterface EmailService
+
+
+<h3>Email Test Page</h3>
+
+<hr />
+<br />
+<div>
+    <p class="alert-success">
+        These are the settings for common email providers.  Substitute in the code as necessary.
+        <br />
+    </p>
+    <p>
+        //GMail<br />
+        smtp.Connect("smtp.gmail.com", 587, SecureSocketOptions.StartTls);
+        <br />
+    </p>
+    <p>
+        //Outlook<br />
+        smtp.Connect("smtp-mail.outlook.com", 587, SecureSocketOptions.StartTls);
+        <br />
+    </p>
+    <p>
+        //Office 365<br />
+        smtp.Connect("smtp.office365.com", 587, SecureSocketOptions.StartTls);
+        <br />
+    </p>
+    <p>
+        //Generic<br />
+        smtp.Connect("smtp.ServerNameOrDomainName", 587, SecureSocketOptions.StartTls);<br />
+        or:<br />
+        smtp.Connect("mail.ServerNameOrDomainName", 587, SecureSocketOptions.StartTls);
+        <br />
+    </p>
+</div>
+<br />
+<hr />
+<br />
+<div class="button-container">
+    <button type="button" class="e-btn e-normal e-primary" @onclick="@SendEmail">Send Email</button>
+</div>
+
+@code {
+  
+
+    public void SendEmail()
+    {
+        // email.From.Add(MailboxAddress.Parse(Con));
+        // email.To.Add(MailboxAddress.Parse("ToEmailAddress"));
+        // email.Subject = "Email Subject goes here";
+        // email.Body = new TextPart(TextFormat.Html) { Text = "This is the body of the email" };
+
+        // // send email
+        // using var smtp = new SmtpClient();
+        // smtp.Connect("smtp-mail.outlook.com", 587, SecureSocketOptions.StartTls);
+        // smtp.Authenticate("FromUserName", "FromUserPassword");
+        // smtp.Send(email);
+        // smtp.Disconnect(true);
+        // if (EmailService.Send("Samk705711@gmail.com", "Email Subject goes here", "This is the body of the email"))
+        // {
+        //     //do something
+        // }
+        // else
+        // {
+        //     //do something else
+        // };
+    }
+}

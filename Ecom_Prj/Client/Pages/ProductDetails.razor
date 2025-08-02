@@ -1,0 +1,55 @@
+﻿@page "/productdetails/{id:int}"
+@inject IproductServices prdserv;
+@inject IcartService cartserv;
+<h3>ProductDetails</h3>
+<style>
+    .original-price{
+        text-decoration:line-through;
+    }
+</style>
+@if (products == null && message != null)
+{
+    <p><em>@message</em></p>
+}
+else
+{
+    <ul class="list-unstyled">
+
+        <li class="media my-3">
+            <div class="media-img-wrapper mr-2">
+                <a href="#">
+                    <img class="media-img" src="@products.ImageUrl" alt="@products.Title" />
+                </a>
+            </div>
+            <div class="media-body">
+                <a href="#">
+                    <h4 class="mb-0">@products.Title</h4>
+                </a>
+                <p>@products.Description</p>
+               
+                @if(products.Variants!=null && products.Variants.Count > 1)
+                {
+                    <div>
+                        <select class="form-control" @bind="currentTypeId">
+                            @foreach(var varint in products.Variants)
+                            {
+                                <option value="@varint.ProductTypeId">@varint.ProductType.Name</option>
+                            }
+                        </select>
+                        </div>
+                }
+                <div class="py-2"></div>
+                @if (GetSelectedVariant()!= null)
+                {
+                    @if (GetSelectedVariant().OriginalPrice > GetSelectedVariant().Price)
+                    {
+                        <h6 class="text-muted original-price">$@GetSelectedVariant().OriginalPrice</h6>
+                    }
+                    <h4>$@GetSelectedVariant().Price</h4>
+                }
+            </div>
+        </li>
+
+    </ul>
+    <button class="btn btn-primary" @onclick="AddToCart"><i class="oi oi-cart">Add To cart</i></button>
+}

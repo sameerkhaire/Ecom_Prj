@@ -1,0 +1,57 @@
+﻿@page "/searchable-dropdown"
+@using MudBlazor
+
+<MudSelect T="int" Label="Assigned Group" Variant="Variant.Outlined"
+           Required="true" RequiredError="An Assigned Group is required."
+           @bind-Value="newTask.GroupId" AdornmentIcon="@Icons.Filled.Group">
+    
+    <InputAdornment>
+        <MudTextField @bind-Value="searchText" Placeholder="Search..." 
+                      Adornment="Adornment.Start" 
+                      AdornmentIcon="@Icons.Filled.Search"
+                      Margin="Margin.None" 
+                      Dense="true" />
+    </InputAdornment>
+
+    @foreach (var group in FilteredGroups)
+    {
+        <MudSelectItem Value="@group.Id">@group.Name</MudSelectItem>
+    }
+</MudSelect>
+
+@code {
+    private string searchText = string.Empty;
+    private int selectedGroupId;
+
+    private List<Group> Groups = new List<Group>
+    {
+        new Group { Id = 1, Name = "Group A" },
+        new Group { Id = 2, Name = "Group B" },
+        new Group { Id = 3, Name = "Group C" },
+        // Add more groups here
+    };
+
+    private IEnumerable<Group> FilteredGroups => Groups
+        .Where(group => string.IsNullOrEmpty(searchText) ||
+                        group.Name.Contains(searchText, StringComparison.OrdinalIgnoreCase))
+        .ToList();
+
+    // private Task OnGroupSelected(int groupId)
+    // {
+    //     selectedGroupId = groupId;
+    //     return Task.CompletedTask;
+    // }
+
+    public class Group
+    {
+        public int Id { get; set; }
+        public string Name { get; set; }
+    }
+
+    public class Task
+    {
+        public int GroupId { get; set; }
+    }
+
+    private Task newTask = new Task();
+}

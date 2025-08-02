@@ -1,0 +1,105 @@
+﻿@page "/mudcard"
+
+<MudContainer>
+    <MudItem xs="12">
+        <MudText Typo="Typo.h6" Class="d-flex justify-center align-center">
+                <span>Added items</span>
+                <MudIconButton Icon="@Icons.Material.Filled.ArrowDropDown" OnClick="data"></MudIconButton>
+        </MudText>
+    </MudItem>
+    <MudItem xs="12">
+        <MudText Typo="Typo.h6" Style="display: flex; justify-content: space-between; align-items: center;">
+            <span>Total payments</span>
+            <a>$ 100</a>
+        </MudText>
+
+    </MudItem>
+    <MudCollapse Expanded="_expanded">
+        This content is collapsible.
+    </MudCollapse>
+</MudContainer>
+
+
+
+
+
+@* <MudCard>
+    <MudCardContent>
+        <MudStack Direction="Column">
+            <!-- Header -->
+            <MudText Typo="Typo.h6">Added items</MudText>
+
+            <!-- Total Payments -->
+            <MudStack Direction="Row" JustifyContent="space-between">
+                <MudText Typo="Typo.subtitle1">Total Payments</MudText>
+                <MudText Typo="Typo.subtitle1">$3190</MudText>
+            </MudStack>
+
+            <!-- Decline Message -->
+            <MudStack Direction="Row" AlignItems="AlignItems.Center">
+                <MudIcon Icon="Icons.Material.Filled.Info" Color="Color.Error" />
+                <MudText Typo="Typo.body2" Color="Color.Error">Payment for 1 item has been declined</MudText>
+            </MudStack>
+
+            <!-- Payment Details Table -->
+                    <MudTh>Name & Payment ID</MudTh>
+                    <MudTh>Qty.</MudTh>
+                    <MudTh>Unit Price</MudTh>
+                    <MudTh>Amount</MudTh>
+                    <MudTr>
+                        <MudTd colspan="4">
+                            <MudStack Direction="Row" JustifyContent="space-between">
+                                <MudText>Anywhere || Lunch - CC</MudText>
+                                <MudText Typo="Typo.body2">#123456</MudText>
+                                <MudText Typo="Typo.body2">$1140</MudText>
+                            </MudStack>
+                        </MudTd>
+                    </MudTr>
+                    <MudTr>
+                        <MudTd>Girls Volleyball 24-25</MudTd>
+                        <MudTd>1</MudTd>
+                        <MudTd>$230</MudTd>
+                        <MudTd>$230</MudTd>
+                    </MudTr>
+                    <MudTr>
+                        <MudTd>Columbus City Schools - Back...</MudTd>
+                        <MudTd>2</MudTd>
+                        <MudTd>$450</MudTd>
+                        <MudTd>$900</MudTd>
+                    </MudTr>
+                    <MudTr>
+                        <MudTd>Transaction fees</MudTd>
+                        <MudTd></MudTd>
+                        <MudTd></MudTd>
+                        <MudTd>$10</MudTd>
+                    </MudTr>
+                    <MudTr>
+                        <MudTd colspan="4">
+                            <MudStack Direction="Row" JustifyContent="space-between">
+                                <MudText>Anywhere || Fees - CC</MudText>
+                                <MudText Typo="Typo.body2">#123456</MudText>
+                                <MudText Typo="Typo.body2">$910</MudText>
+                            </MudStack>
+                        </MudTd>
+                    </MudTr>
+
+            <!-- Declined Item Details -->
+            <MudStack Direction="Column" Spacing="2">
+                <MudStack Direction="Row" AlignItems="AlignItems.Center">
+                    <MudIcon Icon="Icons.Material.Filled.Info" Color="Color.Error" />
+                    <MudText Typo="Typo.body2" Color="Color.Error">Item Name</MudText>
+                </MudStack>
+                <MudText Typo="Typo.body2">Visa Cards are not allowed for this item</MudText>
+            </MudStack>
+        </MudStack>
+    </MudCardContent>
+</MudCard> *@
+
+@code{
+    bool _expanded = true;
+
+    private void data()
+    {
+        _expanded = !_expanded;
+    }
+            }
